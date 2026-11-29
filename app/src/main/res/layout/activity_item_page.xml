@@ -15,12 +15,19 @@
             <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
                 android:gravity="center" android:text="MACROBITE" android:textColor="#F66A2A"
                 android:letterSpacing="0.15" android:textSize="14sp" android:textStyle="bold" />
-            <TextView android:id="@+id/btnCart" android:layout_width="82dp" android:layout_height="48dp"
-                android:background="#F66A2A"
+
+            <TextView
+                android:id="@+id/btnCart"
+                android:layout_width="82dp"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_navigation_button"
+                android:clickable="true"
+                android:contentDescription="Open cart"
+                android:drawableTop="@drawable/ic_cart"
+                android:focusable="true"
+                android:gravity="center"
                 android:paddingTop="15dp"
-                android:gravity="center" android:textSize="14sp"
-                android:clickable="true" android:focusable="true" android:contentDescription="Open cart"
-                android:drawableTop="@drawable/ic_cart" />
+                android:textSize="14sp" />
         </LinearLayout>
 
         <TextView android:layout_width="match_parent" android:layout_height="wrap_content"

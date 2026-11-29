@@ -10,9 +10,9 @@
         android:layout_height="wrap_content"
         android:clipToOutline="true"
         app:cardCornerRadius="18dp"
-        app:cardElevation="0dp"
+        app:cardElevation="3dp"
         app:strokeColor="#FF7000"
-        app:strokeWidth="4dp">
+        app:strokeWidth="3dp">
 
         <LinearLayout
             android:id="@+id/cartItemBackground"

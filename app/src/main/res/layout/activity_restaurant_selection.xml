@@ -13,22 +13,22 @@
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_marginStart="85dp"
-        android:layout_marginEnd="85dp"
         android:layout_marginTop="28dp"
-        android:text="Restaurants"
-        android:textSize="23sp"
-        android:textStyle="bold"
-        android:textColor="#1C2533"
+        android:layout_marginEnd="85dp"
         android:gravity="center"
-        app:layout_constraintStart_toStartOf="parent"
+        android:text="Restaurants"
+        android:textColor="#1C2533"
+        android:textSize="25sp"
+        android:textStyle="bold"
         app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
     <!-- Cart Button -->
     <TextView
         android:id="@+id/textButtonCart"
         android:layout_width="70dp"
-        android:layout_height="45dp"
+        android:layout_height="50dp"
         android:layout_marginStart="10dp"
         android:background="@drawable/mb_primary"
         android:clickable="true"
@@ -44,17 +44,17 @@
     <TextView
         android:id="@+id/textButtonProfile"
         android:layout_width="70dp"
-        android:layout_height="45dp"
+        android:layout_height="50dp"
         android:layout_marginEnd="10dp"
         android:background="@drawable/mb_primary"
-        android:gravity="center"
-        android:drawableTop="@drawable/ic_profile"
-        android:paddingTop="15dp"
         android:clickable="true"
+        android:drawableTop="@drawable/ic_profile"
         android:focusable="true"
-        app:layout_constraintTop_toTopOf="@id/textRestaurantSelection"
+        android:gravity="center"
+        android:paddingTop="15dp"
         app:layout_constraintBottom_toBottomOf="@id/textRestaurantSelection"
-        app:layout_constraintEnd_toEndOf="parent" />
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/textRestaurantSelection" />
 
     <!-- Restaurant Information Card -->
 

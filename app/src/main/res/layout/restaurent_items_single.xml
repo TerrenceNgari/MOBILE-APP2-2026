@@ -18,8 +18,9 @@
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="horizontal"
+            android:background="@drawable/mb_card_food"
             android:gravity="center_vertical"
+            android:orientation="horizontal"
             android:padding="10dp">
 
             <!-- Food Image -->
@@ -27,16 +28,16 @@
                 android:id="@+id/foodImg"
                 android:layout_width="120dp"
                 android:layout_height="120dp"
-                android:scaleType="centerCrop"
                 android:contentDescription="Food image"
-                android:src="@drawable/ic_launcher_background"/>
+                android:scaleType="centerCrop"
+                android:src="@drawable/ic_launcher_background" />
 
             <!-- Food Details -->
             <LinearLayout
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:layout_weight="1"
                 android:layout_marginStart="14dp"
+                android:layout_weight="1"
                 android:orientation="vertical">
 
                 <!-- Food Name -->
@@ -44,12 +45,12 @@
                     android:id="@+id/foodName"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Chicken Burger"
-                    android:textSize="16sp"
-                    android:textStyle="bold"
-                    android:textColor="#1C2533"
+                    android:ellipsize="end"
                     android:maxLines="2"
-                    android:ellipsize="end"/>
+                    android:text="Chicken Burger"
+                    android:textColor="#1C2533"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
 
                 <!-- Price -->
                 <TextView
@@ -58,9 +59,9 @@
                     android:layout_height="wrap_content"
                     android:layout_marginTop="6dp"
                     android:text="$12.99"
+                    android:textColor="#F66A2A"
                     android:textSize="18sp"
-                    android:textStyle="bold"
-                    android:textColor="#F66A2A"/>
+                    android:textStyle="bold" />
 
                 <!-- Discount -->
                 <TextView
@@ -69,10 +70,10 @@
                     android:layout_height="wrap_content"
                     android:layout_marginTop="2dp"
                     android:text="5% OFF"
+                    android:textColor="#D32F2F"
                     android:textSize="14sp"
                     android:textStyle="bold"
-                    android:textColor="#D32F2F"
-                    android:visibility="gone"/>
+                    android:visibility="gone" />
 
                 <!-- Calories -->
                 <TextView
@@ -81,8 +82,8 @@
                     android:layout_height="wrap_content"
                     android:layout_marginTop="4dp"
                     android:text="450 kcal"
-                    android:textSize="13sp"
-                    android:textColor="#697381"/>
+                    android:textColor="#697381"
+                    android:textSize="13sp" />
 
                 <!-- Add Button -->
                 <Button
@@ -91,12 +92,14 @@
                     android:layout_height="44dp"
                     android:layout_marginTop="8dp"
                     android:backgroundTint="#F66A2A"
+                    android:elevation="2dp"
                     android:text="Add +"
+                    android:textAllCaps="false"
+                    android:textColor="#FFFFFF"
                     android:textSize="14sp"
                     android:textStyle="bold"
-                    android:textColor="#FFFFFF"
-                    android:textAllCaps="false"
-                    android:elevation="2dp"/>
+                    app:strokeColor="@color/orange_dark"
+                    app:strokeWidth="2dp" />
 
             </LinearLayout>
 

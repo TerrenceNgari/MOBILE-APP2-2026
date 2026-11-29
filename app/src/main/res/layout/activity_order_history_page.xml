@@ -48,13 +48,13 @@
                 android:id="@+id/btnHistoryCart"
                 android:layout_width="82dp"
                 android:layout_height="48dp"
-                android:drawableTop="@drawable/ic_cart"
-                android:background="#F66A2A"
-                android:gravity="center"
-                android:paddingTop="15dp"
+                android:background="@drawable/bg_navigation_button"
                 android:clickable="true"
+                android:contentDescription="Open cart"
+                android:drawableTop="@drawable/ic_cart"
                 android:focusable="true"
-                android:contentDescription="Open cart" />
+                android:gravity="center"
+                android:paddingTop="15dp" />
         </LinearLayout>
 
         <!-- Page title -->

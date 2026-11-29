@@ -13,12 +13,17 @@
             <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
                 android:gravity="center" android:text="MACROBITE" android:textColor="#F66A2A"
                 android:letterSpacing="0.15" android:textSize="14sp" android:textStyle="bold" />
-            <TextView android:id="@+id/btnProfile" android:layout_width="84dp" android:layout_height="48dp"
-                android:background="#F66A2A"
+
+            <TextView
+                android:id="@+id/btnProfile"
+                android:layout_width="84dp"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_navigation_button"
+                android:clickable="true"
+                android:drawableTop="@drawable/ic_profile"
+                android:focusable="true"
                 android:gravity="center"
-                android:paddingTop="15dp"
-                android:clickable="true" android:focusable="true"
-                android:drawableTop="@drawable/ic_profile"/>
+                android:paddingTop="15dp" />
         </LinearLayout>
         <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
             android:layout_marginTop="28dp" android:text="YOUR ORDER"
