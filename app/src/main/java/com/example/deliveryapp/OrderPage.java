@@ -53,6 +53,19 @@ public class OrderPage extends AppCompatActivity {
         textRestaurantName = findViewById(R.id.restaurentName);
         textRestaurantName.setText(restaurantName);
 
+        //Back button
+        findViewById(R.id.btnBack).setOnClickListener(
+                new View.OnClickListener() {
+                    @Override
+                    public void onClick(View v) {
+                        Intent intent = new Intent(OrderPage.this, RestaurantSelection.class);
+                        startActivity(intent);
+                        finish();
+                    }
+                }
+        );
+
+
         // Profile button
         findViewById(R.id.btnOrderProfile).setOnClickListener(
                 new View.OnClickListener() {
