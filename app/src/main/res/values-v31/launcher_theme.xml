@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.DeliveryApp.Launcher" parent="Theme.DeliveryApp">
+        <item name="android:windowSplashScreenBackground">#FFF6EB</item>
+    </style>
+</resources>

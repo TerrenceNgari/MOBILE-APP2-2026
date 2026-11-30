@@ -1,104 +1,19 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:background="#FFF9F5">
+<?xml version='1.0' encoding='UTF-8'?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#FFF6EB" android:clipChildren="false" android:clipToPadding="false">
 
     <!-- Login Heading -->
-    <TextView
-        android:id="@+id/textLogin"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="70dp"
-        android:text="@string/log_in"
-        android:textColor="#1C2533"
-        android:textSize="42sp"
-        android:textStyle="bold"
-        android:gravity="center"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+    <TextView android:id="@+id/textLogin" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="70dp" android:text="@string/log_in" android:textColor="#262321" android:textSize="42sp" android:textStyle="bold" android:gravity="center" app:layout_constraintTop_toTopOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" android:fontFamily="sans-serif-medium"/>
 
     <!-- Login Description -->
-    <TextView
-        android:id="@+id/textLoginDescription"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="36dp"
-        android:layout_marginEnd="36dp"
-        android:layout_marginTop="20dp"
-        android:text="Please enter your email and password."
-        android:textColor="#697381"
-        android:textSize="16sp"
-        android:gravity="center"
-        app:layout_constraintTop_toBottomOf="@id/textLogin"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+    <TextView android:id="@+id/textLoginDescription" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="36dp" android:layout_marginEnd="36dp" android:layout_marginTop="20dp" android:text="Please enter your email and password." android:textColor="#60554C" android:textSize="16sp" android:gravity="center" app:layout_constraintTop_toBottomOf="@id/textLogin" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"/>
 
     <!-- Email Input -->
-    <EditText
-        android:id="@+id/editTextEmailLogin"
-        android:layout_width="0dp"
-        android:layout_height="58dp"
-        android:layout_marginStart="36dp"
-        android:layout_marginEnd="36dp"
-        android:layout_marginTop="55dp"
-        android:background="@drawable/mb_card"
-        android:paddingStart="18dp"
-        android:paddingEnd="18dp"
-        android:hint="Enter your email address"
-        android:textColor="#1C2533"
-        android:textColorHint="#8B919A"
-        android:textSize="16sp"
-        android:inputType="textEmailAddress"
-        android:singleLine="true"
-        app:layout_constraintTop_toBottomOf="@id/textLoginDescription"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+    <EditText android:id="@+id/editTextEmailLogin" android:layout_width="0dp" android:layout_height="58dp" android:layout_marginStart="36dp" android:layout_marginEnd="36dp" android:layout_marginTop="55dp" android:background="@drawable/mb_input" android:paddingStart="18dp" android:paddingEnd="18dp" android:hint="Enter your email address" android:textColor="#262321" android:textColorHint="#6C5D50" android:textSize="16sp" android:inputType="textEmailAddress" android:singleLine="true" app:layout_constraintTop_toBottomOf="@id/textLoginDescription" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" android:elevation="1dp"/>
 
     <!-- Password Input -->
-    <EditText
-        android:id="@+id/editTextPasswordLogin"
-        android:layout_width="0dp"
-        android:layout_height="58dp"
-        android:layout_marginStart="36dp"
-        android:layout_marginEnd="36dp"
-        android:layout_marginTop="18dp"
-        android:background="@drawable/mb_card"
-        android:paddingStart="18dp"
-        android:paddingEnd="18dp"
-        android:hint="Enter your password"
-        android:textColor="#1C2533"
-        android:textColorHint="#8B919A"
-        android:textSize="16sp"
-        android:inputType="textPassword"
-        android:singleLine="true"
-        app:layout_constraintTop_toBottomOf="@id/editTextEmailLogin"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+    <EditText android:id="@+id/editTextPasswordLogin" android:layout_width="0dp" android:layout_height="58dp" android:layout_marginStart="36dp" android:layout_marginEnd="36dp" android:layout_marginTop="18dp" android:background="@drawable/mb_input" android:paddingStart="18dp" android:paddingEnd="18dp" android:hint="Enter your password" android:textColor="#262321" android:textColorHint="#6C5D50" android:textSize="16sp" android:inputType="textPassword" android:singleLine="true" app:layout_constraintTop_toBottomOf="@id/editTextEmailLogin" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" android:elevation="1dp"/>
 
     <!-- Login Button -->
-    <TextView
-        android:id="@+id/textButtonLoginSubmit"
-        android:layout_width="0dp"
-        android:layout_height="58dp"
-        android:layout_marginStart="36dp"
-        android:layout_marginEnd="36dp"
-        android:layout_marginTop="40dp"
-        android:background="@drawable/mb_primary"
-        android:gravity="center"
-        android:text="@string/log_in"
-        android:textColor="#FFFFFF"
-        android:textSize="18sp"
-        android:textStyle="bold"
-        android:clickable="true"
-        android:focusable="true"
-        android:elevation="3dp"
-        app:layout_constraintTop_toBottomOf="@id/editTextPasswordLogin"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+    <TextView android:id="@+id/textButtonLoginSubmit" android:layout_width="0dp" android:layout_height="58dp" android:layout_marginStart="36dp" android:layout_marginEnd="36dp" android:layout_marginTop="40dp" android:background="@drawable/mb_primary" android:gravity="center" android:text="@string/log_in" android:textColor="#FFFFFF" android:textSize="18sp" android:textStyle="bold" android:clickable="true" android:focusable="true" android:elevation="3dp" app:layout_constraintTop_toBottomOf="@id/editTextPasswordLogin" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" android:fontFamily="sans-serif-medium"/>
 
 </androidx.constraintlayout.widget.ConstraintLayout>

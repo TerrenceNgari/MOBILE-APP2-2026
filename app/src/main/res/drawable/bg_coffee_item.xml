@@ -1,11 +1,6 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
     <item>
-        <bitmap
-            android:src="@drawable/coffee_house_pattern"
-            android:gravity="fill"
-            android:tileMode="disabled"
-            android:alpha="0.3"
-            />
+        <bitmap android:src="@drawable/coffee_house_pattern" android:gravity="fill" android:tileMode="disabled" android:alpha="0.22"/>
     </item>
-</layer-list>
+<item><shape><solid android:color="#F9FFFFFF"/></shape></item></layer-list>

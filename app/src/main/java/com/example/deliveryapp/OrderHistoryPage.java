@@ -45,6 +45,7 @@ public class OrderHistoryPage extends AppCompatActivity {
         super.onCreate(savedInstanceState);
 
         setContentView(R.layout.activity_order_history_page);
+        AmbientBackground.install(this);
 
         initializeViews();
         setupButtons();

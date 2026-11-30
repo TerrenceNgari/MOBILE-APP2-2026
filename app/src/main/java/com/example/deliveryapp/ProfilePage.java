@@ -61,6 +61,7 @@ public class ProfilePage extends AppCompatActivity {
         super.onCreate(savedInstanceState);
 
         setContentView(R.layout.activity_profile_page);
+        AmbientBackground.install(this);
 
         initializeViews();
         setupButtons();

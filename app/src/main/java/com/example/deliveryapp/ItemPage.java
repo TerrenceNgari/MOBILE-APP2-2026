@@ -54,6 +54,7 @@ public class ItemPage extends AppCompatActivity {
         super.onCreate(savedInstanceState);
 
         setContentView(R.layout.activity_item_page);
+        AmbientBackground.install(this);
 
         // 1. Connect Java variables to XML views
         initializeViews();

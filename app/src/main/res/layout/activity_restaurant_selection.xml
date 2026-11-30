@@ -1,75 +1,17 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:background="#FFF9F5">
+<?xml version='1.0' encoding='UTF-8'?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#FFF6EB" android:clipChildren="false" android:clipToPadding="false">
 
     <!-- Page Title -->
-    <TextView
-        android:id="@+id/textRestaurantSelection"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="85dp"
-        android:layout_marginTop="28dp"
-        android:layout_marginEnd="85dp"
-        android:gravity="center"
-        android:text="Restaurants"
-        android:textColor="#1C2533"
-        android:textSize="25sp"
-        android:textStyle="bold"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+    <TextView android:id="@+id/textRestaurantSelection" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="65dp" android:layout_marginTop="28dp" android:layout_marginEnd="65dp" android:gravity="center" android:text="Restaurants" android:textColor="#262321" android:textSize="25sp" android:textStyle="bold" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" android:fontFamily="sans-serif-medium"/>
 
     <!-- Cart Button -->
-    <TextView
-        android:id="@+id/textButtonCart"
-        android:layout_width="70dp"
-        android:layout_height="50dp"
-        android:layout_marginStart="10dp"
-        android:background="@drawable/mb_primary"
-        android:clickable="true"
-        android:drawableTop="@drawable/ic_cart"
-        android:focusable="true"
-        android:gravity="center"
-        android:paddingTop="15dp"
-        app:layout_constraintBottom_toBottomOf="@id/textRestaurantSelection"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="@id/textRestaurantSelection" />
+    <TextView android:id="@+id/textButtonCart" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginStart="10dp" android:background="@drawable/mb_primary" android:clickable="true" android:drawableTop="@drawable/ic_cart" android:focusable="true" android:gravity="center" android:paddingTop="12dp" app:layout_constraintBottom_toBottomOf="@id/textRestaurantSelection" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/textRestaurantSelection" android:elevation="3dp"/>
 
     <!-- Profile Button -->
-    <TextView
-        android:id="@+id/textButtonProfile"
-        android:layout_width="70dp"
-        android:layout_height="50dp"
-        android:layout_marginEnd="10dp"
-        android:background="@drawable/mb_primary"
-        android:clickable="true"
-        android:drawableTop="@drawable/ic_profile"
-        android:focusable="true"
-        android:gravity="center"
-        android:paddingTop="15dp"
-        app:layout_constraintBottom_toBottomOf="@id/textRestaurantSelection"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintTop_toTopOf="@id/textRestaurantSelection" />
+    <TextView android:id="@+id/textButtonProfile" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="10dp" android:background="@drawable/mb_primary" android:clickable="true" android:drawableTop="@drawable/ic_profile" android:focusable="true" android:gravity="center" android:paddingTop="12dp" app:layout_constraintBottom_toBottomOf="@id/textRestaurantSelection" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="@id/textRestaurantSelection" android:elevation="3dp"/>
 
     <!-- Restaurant Information Card -->
 
-    <androidx.recyclerview.widget.RecyclerView
-        android:id="@+id/recyclerViewRestaurants"
-        android:layout_width="0dp"
-        android:layout_height="0dp"
-        android:layout_marginStart="24dp"
-        android:layout_marginTop="30dp"
-        android:layout_marginEnd="24dp"
-        android:layout_marginBottom="10dp"
-        android:paddingBottom="10dp"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/textRestaurantSelection" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/recyclerViewRestaurants" android:layout_width="0dp" android:layout_height="0dp" android:layout_marginStart="10dp" android:layout_marginTop="22dp" android:layout_marginEnd="10dp" android:layout_marginBottom="10dp" android:paddingBottom="18dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/textRestaurantSelection" android:clipChildren="false" android:clipToPadding="false" android:paddingTop="4dp"/>
 
 </androidx.constraintlayout.widget.ConstraintLayout>

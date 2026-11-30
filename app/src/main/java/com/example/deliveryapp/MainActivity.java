@@ -80,6 +80,7 @@ public class MainActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
 
         setContentView(R.layout.activity_main);
+        AmbientBackground.install(this);
 
         // Firebase
         auth = FirebaseAuth.getInstance();

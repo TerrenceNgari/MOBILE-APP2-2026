@@ -1,130 +1,22 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/main"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:background="#FFF9F5"
-    tools:context=".OrderPage">
+<?xml version='1.0' encoding='UTF-8'?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#FFF6EB" tools:context=".OrderPage" android:clipChildren="false" android:clipToPadding="false">
 
     <!-- Restaurant Name -->
-    <LinearLayout
-        android:id="@+id/container_order_navigation"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="10dp"
-        android:gravity="center_vertical"
-        android:orientation="horizontal"
-        android:paddingStart="15dp"
-        android:paddingEnd="15dp"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent">
+    <TextView android:id="@+id/restaurentName" android:layout_width="0dp" android:layout_height="48dp" android:layout_marginTop="10dp" android:text="Restaurant" android:textSize="23sp" android:textStyle="bold" android:textColor="#262321" android:gravity="center" app:layout_constraintStart_toEndOf="@id/btnMenuBack" app:layout_constraintEnd_toStartOf="@id/cartBtn" android:layout_marginStart="8dp" android:layout_marginEnd="8dp" android:maxLines="1" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="14sp" android:autoSizeMaxTextSize="23sp" android:autoSizeStepGranularity="1sp" app:layout_constraintTop_toTopOf="parent" android:fontFamily="sans-serif-medium"/>
 
-        <!-- Back Button -->
-        <TextView
-            android:id="@+id/btnBack"
-            android:layout_width="48dp"
-            android:layout_height="48dp"
-            android:layout_marginLeft="11dp"
-            android:layout_marginRight="11dp"
-            android:background="@drawable/mb_card"
-            android:clickable="true"
-            android:contentDescription="Back to restaurant selection"
-            android:focusable="true"
-            android:gravity="center"
-            android:text="‹"
-            android:textColor="#243040"
-            android:textSize="33sp" />
+    <!-- Back to restaurant selection -->
+    <ImageButton android:id="@+id/btnMenuBack" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginStart="10dp" android:background="@drawable/mb_outline" android:src="@drawable/ic_menu_back" android:scaleType="centerInside" android:contentDescription="Back to restaurants" android:clickable="true" android:focusable="true" android:elevation="2dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/restaurentName" app:layout_constraintBottom_toBottomOf="@id/restaurentName"/>
 
-        <Space
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_weight="9" />
+    <!-- Cart Button -->
+    <TextView android:id="@+id/cartBtn" android:contentDescription="Open cart" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="8dp" android:background="@drawable/bg_navigation_button" android:clickable="true" android:drawableTop="@drawable/ic_cart" android:focusable="true" android:gravity="center" android:paddingTop="12dp" app:layout_constraintBottom_toBottomOf="@+id/restaurentName" app:layout_constraintEnd_toStartOf="@id/btnOrderProfile" app:layout_constraintTop_toTopOf="@+id/restaurentName" android:elevation="3dp"/>
 
-        <!-- Cart Button -->
-        <TextView
-            android:id="@+id/cartBtn"
-            android:layout_width="70dp"
-            android:layout_height="50dp"
-            android:background="@drawable/bg_navigation_button"
-            android:clickable="true"
-            android:drawableTop="@drawable/ic_cart"
-            android:focusable="true"
-            android:gravity="center"
-            android:paddingTop="15dp" />
-
-        <Space
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_weight="9" />
-
-        <!-- Profile Button -->
-        <TextView
-            android:id="@+id/btnOrderProfile"
-            android:layout_width="70dp"
-            android:layout_height="50dp"
-            android:background="@drawable/bg_navigation_button"
-            android:clickable="true"
-            android:drawableTop="@drawable/ic_profile"
-            android:focusable="true"
-            android:gravity="center"
-            android:paddingTop="15dp" />
-
-    </LinearLayout>
-
-    <TextView
-        android:id="@+id/restaurentName"
-        android:layout_width="251dp"
-        android:layout_height="40dp"
-        android:layout_marginTop="6dp"
-        android:gravity="center"
-        android:text="Restaurant"
-        android:textColor="#1C2533"
-        android:textSize="25sp"
-        android:textStyle="bold"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/container_order_navigation" />
-
+    <!-- Profile Button -->
+    <TextView android:id="@+id/btnOrderProfile" android:contentDescription="Open profile" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="10dp" android:background="@drawable/bg_navigation_button" android:clickable="true" android:drawableTop="@drawable/ic_profile" android:focusable="true" android:gravity="center" android:paddingTop="12dp" app:layout_constraintBottom_toBottomOf="@+id/restaurentName" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="@+id/restaurentName" android:elevation="3dp"/>
 
     <!-- Search Bar -->
-    <EditText
-        android:id="@+id/searchBar"
-        android:layout_width="0dp"
-        android:layout_height="55dp"
-        android:layout_marginStart="24dp"
-        android:layout_marginTop="4dp"
-        android:layout_marginEnd="24dp"
-        android:background="@drawable/mb_card"
-        android:backgroundTint="#FFFFFF"
-        android:gravity="center_vertical"
-        android:hint="Search food"
-        android:inputType="text"
-        android:paddingStart="18dp"
-        android:paddingEnd="18dp"
-        android:singleLine="true"
-        android:textColor="#1C2533"
-        android:textColorHint="#8B919A"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/restaurentName" />
+    <EditText android:id="@+id/searchBar" android:layout_width="0dp" android:layout_height="55dp" android:layout_marginStart="24dp" android:layout_marginEnd="24dp" android:layout_marginTop="16dp" android:background="@drawable/mb_input" android:textColor="#262321" android:textColorHint="#6C5D50" android:paddingStart="18dp" android:paddingEnd="18dp" android:gravity="center_vertical" android:hint="Search food" android:inputType="text" android:singleLine="true" app:layout_constraintTop_toBottomOf="@id/cartBtn" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" android:elevation="1dp"/>
 
     <!-- Food Items RecyclerView -->
-    <androidx.recyclerview.widget.RecyclerView
-        android:id="@+id/restItemsRecView"
-        android:layout_width="0dp"
-        android:layout_height="0dp"
-        android:layout_marginTop="16dp"
-        android:paddingStart="8dp"
-        android:paddingEnd="8dp"
-        android:paddingBottom="16dp"
-        android:clipToPadding="false"
-        app:layout_constraintTop_toBottomOf="@id/searchBar"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/restItemsRecView" android:layout_width="0dp" android:layout_height="0dp" android:layout_marginTop="16dp" android:paddingStart="12dp" android:paddingEnd="12dp" android:paddingBottom="18dp" android:clipToPadding="false" app:layout_constraintTop_toBottomOf="@id/searchBar" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" android:clipChildren="false"/>
 
 </androidx.constraintlayout.widget.ConstraintLayout>

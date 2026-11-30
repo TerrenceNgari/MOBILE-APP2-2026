@@ -18,6 +18,7 @@ public class Login extends AppCompatActivity {
     protected void onCreate(@Nullable Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_login);
+        AmbientBackground.install(this);
 
         //Firebase Authentication: Initialization
         auth = FirebaseAuth.getInstance(); //Allow access to firebase Authentication services

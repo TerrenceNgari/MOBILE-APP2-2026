@@ -1,105 +1,30 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:orientation="vertical"
-    android:padding="5dp"
-    android:background="#FFF9F5">
+<?xml version='1.0' encoding='UTF-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="11dp" android:background="@android:color/transparent" android:clipChildren="false" android:clipToPadding="false">
 
-    <androidx.cardview.widget.CardView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        app:cardCornerRadius="20dp"
-        app:cardElevation="4dp"
-        app:cardBackgroundColor="#FFFFFF">
+    <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="22dp" app:cardElevation="6dp" app:cardBackgroundColor="#FFFFFF" app:cardUseCompatPadding="false">
 
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:background="@drawable/mb_card_food"
-            android:gravity="center_vertical"
-            android:orientation="horizontal"
-            android:padding="10dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/mb_card_food" android:gravity="center_vertical" android:orientation="horizontal" android:padding="12dp" android:clipChildren="false" android:clipToPadding="false">
 
             <!-- Food Image -->
-            <ImageView
-                android:id="@+id/foodImg"
-                android:layout_width="120dp"
-                android:layout_height="120dp"
-                android:contentDescription="Food image"
-                android:scaleType="centerCrop"
-                android:src="@drawable/ic_launcher_background" />
+            <ImageView android:id="@+id/foodImg" android:layout_width="114dp" android:layout_height="128dp" android:contentDescription="Food image" android:scaleType="centerCrop" android:src="@drawable/ic_launcher_background" android:background="@drawable/mb_photo_clip" android:clipToOutline="true"/>
 
             <!-- Food Details -->
-            <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="14dp"
-                android:layout_weight="1"
-                android:orientation="vertical">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="14dp" android:layout_weight="1" android:orientation="vertical" android:clipChildren="false" android:clipToPadding="false">
 
                 <!-- Food Name -->
-                <TextView
-                    android:id="@+id/foodName"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:ellipsize="end"
-                    android:maxLines="2"
-                    android:text="Chicken Burger"
-                    android:textColor="#1C2533"
-                    android:textSize="16sp"
-                    android:textStyle="bold" />
+                <TextView android:id="@+id/foodName" android:layout_width="match_parent" android:layout_height="wrap_content" android:ellipsize="end" android:maxLines="2" android:text="Chicken Burger" android:textColor="#262321" android:textSize="17sp" android:textStyle="bold" android:fontFamily="sans-serif-medium"/>
 
                 <!-- Price -->
-                <TextView
-                    android:id="@+id/foodPrice"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="6dp"
-                    android:text="$12.99"
-                    android:textColor="#F66A2A"
-                    android:textSize="18sp"
-                    android:textStyle="bold" />
+                <TextView android:id="@+id/foodPrice" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="$12.99" android:textColor="#D64000" android:textSize="20sp" android:textStyle="bold" android:fontFamily="sans-serif-medium"/>
 
                 <!-- Discount -->
-                <TextView
-                    android:id="@+id/foodDiscount"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="2dp"
-                    android:text="5% OFF"
-                    android:textColor="#D32F2F"
-                    android:textSize="14sp"
-                    android:textStyle="bold"
-                    android:visibility="gone" />
+                <TextView android:id="@+id/foodDiscount" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="5% OFF" android:textColor="#C63A00" android:textSize="14sp" android:textStyle="bold" android:visibility="gone" android:fontFamily="sans-serif-medium"/>
 
                 <!-- Calories -->
-                <TextView
-                    android:id="@+id/foodCalories"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="4dp"
-                    android:text="450 kcal"
-                    android:textColor="#697381"
-                    android:textSize="13sp" />
+                <TextView android:id="@+id/foodCalories" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="450 kcal" android:textColor="#60554C" android:textSize="13sp"/>
 
                 <!-- Add Button -->
-                <Button
-                    android:id="@+id/foodAddBtn"
-                    android:layout_width="match_parent"
-                    android:layout_height="44dp"
-                    android:layout_marginTop="8dp"
-                    android:backgroundTint="#F66A2A"
-                    android:elevation="2dp"
-                    android:text="Add +"
-                    android:textAllCaps="false"
-                    android:textColor="#FFFFFF"
-                    android:textSize="14sp"
-                    android:textStyle="bold"
-                    app:strokeColor="@color/orange_dark"
-                    app:strokeWidth="2dp" />
+                <Button android:id="@+id/foodAddBtn" android:layout_width="match_parent" android:layout_height="46dp" android:layout_marginTop="8dp" android:backgroundTint="#D64000" android:elevation="2dp" android:text="Add +" android:textAllCaps="false" android:textColor="#FFFFFF" android:textSize="14sp" android:textStyle="bold" app:strokeWidth="0dp" app:cornerRadius="17dp"/>
 
             </LinearLayout>
 

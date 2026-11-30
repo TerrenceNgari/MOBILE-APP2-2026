@@ -12,6 +12,7 @@ public class StartPage extends AppCompatActivity {
     protected void onCreate(@Nullable Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_start);
+        AmbientBackground.install(this);
 
         TextView loginButton = findViewById(R.id.textButtonLogin);
         TextView signupButton = findViewById(R.id.textButtonSignup);

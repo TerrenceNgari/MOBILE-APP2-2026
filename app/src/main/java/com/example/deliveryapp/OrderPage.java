@@ -47,24 +47,20 @@ public class OrderPage extends AppCompatActivity {
         super.onCreate(savedInstanceState);
 
         setContentView(R.layout.activity_order_page);
+        AmbientBackground.install(this);
 
         String restaurantId = getIntent().getStringExtra("restaurantId");
         String restaurantName = getIntent().getStringExtra("restaurantName");
         textRestaurantName = findViewById(R.id.restaurentName);
         textRestaurantName.setText(restaurantName);
 
-        //Back button
-        findViewById(R.id.btnBack).setOnClickListener(
-                new View.OnClickListener() {
-                    @Override
-                    public void onClick(View v) {
-                        Intent intent = new Intent(OrderPage.this, RestaurantSelection.class);
-                        startActivity(intent);
-                        finish();
-                    }
-                }
-        );
-
+        // Back to the restaurant selection (home) screen.
+        findViewById(R.id.btnMenuBack).setOnClickListener(v -> {
+            Intent homeIntent = new Intent(OrderPage.this, RestaurantSelection.class);
+            homeIntent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
+            startActivity(homeIntent);
+            finish();
+        });
 
         // Profile button
         findViewById(R.id.btnOrderProfile).setOnClickListener(
